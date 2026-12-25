@@ -4,18 +4,21 @@ Jeu d'action et de rôle steampunk, en 3D vue de haut, à jouer seul. Paris, mar
 Prototype gratuit, en français, en cours de développement.
 
 ## Télécharger la dernière version
-- [**Windows** (830 Mo)](https://github.com/Wyyllys/arpg-sp-telechargement/releases/latest/download/arpg_sp.exe)
+- [**Windows** (1 Go)](https://github.com/Wyyllys/arpg-sp-telechargement/releases/latest/download/arpg_sp.exe)
 
 ![L'accueil](images/accueil.jpg)
 
 ## Ce qu'on y trouve
-- **Une campagne**, « Un seul courant » : quatre chapitres jouables sur six prévus (Paris, Égypte, Bohême, Islande), avec quêtes, choix et sauvegarde.
+- **Une campagne**, « Un seul courant » : cinq chapitres jouables sur six prévus (Paris, Égypte, Bohême, Islande, Colorado), avec quêtes, choix et sauvegarde.
 - **Trois enseignements** à suivre : Nikola Tesla (la foudre), Marie Curie (le corps à corps et la radioactivité), Étienne-Jules Marey (le tir à distance).
 - **Votre disciple** : son nom, son genre, ses techniques, ses passifs et son équipement.
+- **L'établi**, ouvert partout : démonter les pièces en trop, et se servir de leurs rouages pour améliorer celles qu'on garde.
 - **La pression de vapeur** à la place de la magie : elle alimente les techniques, et trop de pression devient dangereux.
 - **Des cartes différentes à chaque partie**, et du butin aux propriétés tirées au sort.
 - **Des cartes libres**, sans la campagne, depuis l'écran d'accueil.
 
+![Le Colorado](images/colorado.jpg)
+![L'établi](images/etabli.jpg)
 ![L'Islande](images/islande.jpg)
 ![La Bohême](images/boheme.jpg)
 
@@ -27,7 +30,7 @@ Au premier lancement, Windows affiche un avertissement, car le jeu n'est pas sig
 
 ## Commandes
 Clic gauche : marcher, frapper, ramasser. Clic droit, 1, 2, 3 : techniques. Espace : vidange. ZQSD : marcher au clavier. Maj : frapper sur place.
-F : ramasser. I : équipement. T : techniques. J : journal. Molette : zoom. Échap : menu.
+F : ramasser. I : équipement. B : établi. T : techniques. J : journal. Molette : zoom. Échap : menu.
 
 ## À propos des personnages
 C'est une fiction. Les savants cités ont existé, mais l'histoire, leurs paroles et leurs images sont inventées ; le jeu n'a aucun lien avec
